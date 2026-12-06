@@ -2,6 +2,8 @@
 name = "sigmaos_dos_ms"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS dos-ms component"
 
 [lib]
 name = "sigmaos_dos_ms"
