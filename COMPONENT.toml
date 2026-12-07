@@ -12,3 +12,9 @@ principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources", 
 status = "Implemented"
 test_evidence = "3 tests passing with cargo test --lib --offline"
 next_milestone = "Hardware and runtime integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-userland"
+date = "2026-12-07"
+note = "Identical 128-line Supervisor scaffold consolidated into SigmaOS-userland (working implementation); repo archived (reversible via unarchive)."
