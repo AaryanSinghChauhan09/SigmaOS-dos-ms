@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dos-ms-maintenance
-description: Maintain SigmaOS-dos-ms (system): MS-DOS execution and interrupt vector bridge for SigmaOS
+description: "Maintain SigmaOS-dos-ms (system): MS-DOS execution and interrupt vector bridge for SigmaOS"
 ---
 
 # SigmaOS-dos-ms Maintenance & Parity Skill
