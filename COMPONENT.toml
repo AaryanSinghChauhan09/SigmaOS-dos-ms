@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-dos-ms"
 description = "MS-DOS execution and interrupt vector bridge for SigmaOS"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 3
 
